@@ -17,6 +17,10 @@
             Console.WriteLine($" Resultado de {operacion}:  {resultado}  ");
         }
 
+        static int Multiplicar(int a, int b)
+        {
+            return a * b;
+        }
         static void Main()
         {
             Console.Write(" Introduce el primer número: ");
@@ -30,6 +34,9 @@
 
             int resultadoResta = Restar(num1, num2);
             MostrarResultado(" la resta", resultadoResta);
+
+            int resultadoMultiplicacion = Multiplicar(num1, num2);
+            MostrarResultado("la multiplicación", resultadoMultiplicacion);
         }
     }
 }
