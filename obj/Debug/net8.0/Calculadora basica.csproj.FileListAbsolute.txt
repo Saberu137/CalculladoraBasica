@@ -1,0 +1,14 @@
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\bin\Debug\net8.0\Calculadora basica.exe
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\bin\Debug\net8.0\Calculadora basica.deps.json
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\bin\Debug\net8.0\Calculadora basica.runtimeconfig.json
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\bin\Debug\net8.0\Calculadora basica.dll
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\bin\Debug\net8.0\Calculadora basica.pdb
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\obj\Debug\net8.0\Calculadora basica.GeneratedMSBuildEditorConfig.editorconfig
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\obj\Debug\net8.0\Calculadora basica.AssemblyInfoInputs.cache
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\obj\Debug\net8.0\Calculadora basica.AssemblyInfo.cs
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\obj\Debug\net8.0\Calculadora basica.csproj.CoreCompileInputs.cache
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\obj\Debug\net8.0\Calculadora basica.dll
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\obj\Debug\net8.0\refint\Calculadora basica.dll
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\obj\Debug\net8.0\Calculadora basica.pdb
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\obj\Debug\net8.0\Calculadora basica.genruntimeconfig.cache
+C:\projectos-clase\programacion\Personales\dgarcia\Calculadora basica\obj\Debug\net8.0\ref\Calculadora basica.dll
