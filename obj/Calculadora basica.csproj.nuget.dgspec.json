@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\projectos-clase\\programacion\\Personales\\dgarcia\\Calculadora basica\\Calculadora basica.csproj": {}
+    "C:\\Users\\saberu\\Desktop\\Calculadora basica\\Calculadora basica.csproj": {}
   },
   "projects": {
-    "C:\\projectos-clase\\programacion\\Personales\\dgarcia\\Calculadora basica\\Calculadora basica.csproj": {
+    "C:\\Users\\saberu\\Desktop\\Calculadora basica\\Calculadora basica.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\projectos-clase\\programacion\\Personales\\dgarcia\\Calculadora basica\\Calculadora basica.csproj",
+        "projectUniqueName": "C:\\Users\\saberu\\Desktop\\Calculadora basica\\Calculadora basica.csproj",
         "projectName": "Calculadora basica",
-        "projectPath": "C:\\projectos-clase\\programacion\\Personales\\dgarcia\\Calculadora basica\\Calculadora basica.csproj",
+        "projectPath": "C:\\Users\\saberu\\Desktop\\Calculadora basica\\Calculadora basica.csproj",
         "packagesPath": "C:\\Users\\saberu\\.nuget\\packages\\",
-        "outputPath": "C:\\projectos-clase\\programacion\\Personales\\dgarcia\\Calculadora basica\\obj\\",
+        "outputPath": "C:\\Users\\saberu\\Desktop\\Calculadora basica\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
