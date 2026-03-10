@@ -11,12 +11,16 @@
         {
             return a - b;
         }
-
+        static int dividir( int a, int b)
+        {
+            return a / b;
+        }
         static void MostrarResultado(string operacion, int resultado)
         {
             Console.WriteLine($" Resultado de {operacion}:  {resultado}  ");
         }
 
+        
         static void Main()
         {
             Console.Write(" Introduce el primer número: ");
@@ -30,6 +34,9 @@
 
             int resultadoResta = Restar(num1, num2);
             MostrarResultado(" la resta", resultadoResta);
+            int resultadoDivision = dividir(num1, num2);
+            MostrarResultado("La division", resultadoDivision);
+
         }
     }
 }
